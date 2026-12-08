@@ -20032,5 +20032,193 @@ export const games =
                     }
                 },
             ]
+        },
+        {
+            "id": "75",
+            "nombre": 'One Round?',
+            "imagen": "one_round.jpg",
+            "jugadores": "2-12",
+            "mejor": "4",
+            "tiempo": "15 minutos",
+            "edad": "8+",
+            "year": "2025",
+            "autor": "Tobias Tesar",
+            "complejidad": "1.13/5",
+            "dependencia": "No",
+            "tipos": "Party, Cooperativo, Filler",
+            "mecanicas": "Deducción",
+            "pdf": "https://drive.google.com/file/d/1sK6j5rzHrNGQq1sGDFNRdtYmcQnPzMaI/view?usp=sharing",
+            "video": [
+                {
+                    "elemento": {
+                        "tipo": "subtitulo",
+                        "contenido": "Como jugar"
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "video",
+                        "contenido": "https://www.youtube-nocookie.com/embed/q9PVLJPn66Q?si=lX2cGKxUWW8j7GpZ"
+
+                    }
+                }
+            ],
+            "descripcion": [
+                {
+                    "elemento": {
+                        "tipo": "parrafo",
+                        "contenido": "One Round? es un party game cooperativo de asociación de palabras y deducción diseñado por Tobias Tesar y publicado por Devir. El objetivo del grupo es ir construyendo y completando un círculo de conceptos conectados a partir de pistas precisas, logrando que cada nueva carta encaje en el punto exacto que le corresponde dentro de la secuencia."
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "parrafo",
+                        "contenido": 'La partida arranca colocando en el centro de la mesa tres cartas base con referencias numéricas (como 100/0, 33 y 66) que marcan los puntos de partida del círculo. En cada turno, una persona da una pista pensada para ayudar al resto a ubicar una palabra o concepto en un hueco específico entre cartas ya colocadas, poniendo a prueba la intuición compartida y la lectura de cómo piensa cada integrante del grupo.'
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "parrafo",
+                        "contenido": 'Su ritmo ágil, con partidas cortas de unos 15 minutos y reglas fáciles de explicar, lo hace ideal tanto en pareja como en grupos grandes de hasta 12 jugadores a partir de los 8 años. Además, el uso de cartas escribibles y rotulador borrable le da dinamismo y rejugabilidad, convirtiendo cada ronda en una mezcla rápida de creatividad, comunicación y pequeños momentos de caos mental cuando dos personas interpretan la misma pista de forma distinta.'
+                    }
+                }
+            ],
+            "guia": [
+                {
+                    "elemento": {
+                        "tipo": "subtitulo",
+                        "contenido": " Preparación de la Mesa"
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "listanum",
+                        "contenido": [
+                            {
+                                "item": 'Formar el círculo inicial: Coloca en el centro de la mesa las 3 cartas base con los números 100/0, 33 y 66.'
+                            },
+                            {
+                                "item": 'Escribir las palabras de origen: Escribe una palabra en cada una de las 3 cartas base (puedes inventarlas o usarlas del cuaderno de desafíos; ej. pastel, trabajo, fruta).'
+                            },
+                            {
+                                "item": 'Mazo de juego: Baraja las cartas numeradas (del 1 al 100, excluyendo las base) y roba 12 cartas bocabajo para formar el mazo central.'
+                            },
+                            {
+                                "item": 'Vidas: En el modo cooperativo, coloca 3 fichas de vida con el corazón a la vista.'
+                            }
+                        ]
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "subtitulo",
+                        "contenido": "Desarrollo de un Turno"
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "parrafo",
+                        "contenido": 'Un jugador actúa como Informante y la persona a su derecha activa el reloj de arena de 20 segundos:'
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "listanum",
+                        "contenido": [
+                            {
+                                "item": 'Roba en secreto: El Informante roba 1 carta del mazo, revisa su número sin que nadie lo vea e identifica dónde encaja en el orden numérico del círculo.'
+                            },
+                            {
+                                "item": 'Da la pista: Antes de que venza el tiempo, dice una sola palabra que conecte conceptualmente los dos términos adyacentes del hueco correspondiente.'
+                            },
+                            {
+                                "item": 'Deliberación: El resto del grupo debate y marca la posición donde cree que va la carta colocándole el reloj de arena.'
+                            },
+                            {
+                                "item": 'Resolución:'
+                            },
+                            {
+                                "elemento": {
+                                    "tipo": "lista",
+                                    "contenido": [
+                                        {
+                                            "item": 'Acierto: Se voltea la carta, se escribe en ella la palabra usada como pista y se inserta en la posición correcta.'
+                                        },
+                                        {
+                                            "item": 'Fallo: El equipo pierde 1 vida. De todas formas, se escribe la palabra y la carta se coloca en su lugar correcto para extender el círculo.'
+                                        }
+                                    ]
+                                }
+                            },
+                        ]
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "subtitulo",
+                        "contenido": "Reglas Estrictas para Pistas"
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "lista",
+                        "contenido": [
+                            {
+                                "item": 'Solo 1 palabra: Prohibido usar frases, conectores o palabras inventadas (salvo nombres propios).'
+                            },
+                            {
+                                "item": 'Misma raíz prohibida: No puedes usar palabras derivados que compartan raíz con alguna del círculo (ej. si está la palabra granja, no puedes decir granjero).'
+                            },
+                            {
+                                "item": 'Sin datos externos: Prohibido hacer referencia al valor numérico, color de la carta o su posición física en la mesa.'
+                            },
+                            {
+                                "item": 'Cara de póker: El Informante debe evitar gestos, miradas fijas o comunicación no verbal hacia el espacio correcto.'
+                            }
+                        ]
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "subtitulo",
+                        "contenido": "Tiempo Extra y Final de Juego"
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "lista",
+                        "contenido": [
+                            {
+                                "item": 'Tiempo Extra: Si se pierde la 3.ª vida, entran en tiempo extra. El reloj se gira tanto para pensar la pista como para que el equipo deduzca. Cualquier fallo durante el tiempo extra causa la derrota inmediata.'
+                            },
+                            {
+                                "item": 'Condición de victoria: Se gana la partida al colocar con éxito la 12.ª y última carta. Si fallan en la última carta, pierden 1 vida y deben robar una carta de reemplazo para seguir intentándolo.'
+                            },
+                        ]
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "subtitulo",
+                        "contenido": "Modo Competitivo por Equipos"
+                    }
+                },
+                {
+                    "elemento": {
+                        "tipo": "lista",
+                        "contenido": [
+                            {
+                                "item": 'Se forman 2 equipos con 3 vidas independientes cada uno, compartiendo el mismo círculo de palabras.'
+                            },
+                            {
+                                "item": 'Rebote: Si el equipo activo falla, pierde 1 vida y el equipo rival puede intentar adivinar. Si acierta, el rival recupera 1 vida perdida.'
+                            },
+                            {
+                                "item": 'Muerte Súbita (Desempate): En caso de empate tras 12 cartas, los Informantes de ambos equipos ven la misma carta simultáneamente. El primero en cantar su pista otorga a su equipo la oportunidad de adivinar para ganar o perder la partida directamente.'
+                            }
+                        ]
+                    }
+                }
+            ]
         }
     ] 
