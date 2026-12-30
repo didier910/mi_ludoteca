@@ -1,4 +1,6 @@
 import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
+import { faArrowsRotate } from '@fortawesome/free-solid-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { questions } from '../../../data/questions';
 import { generarColorHSLSobrio } from '../../../helpers/coloresSobrios';
 
@@ -52,6 +54,31 @@ export const TableroBasta = () => {
     setState(prev => ({ ...prev, preguntasYColores: resultado }));
   }, []);
 
+  const regenerarPregunta = useCallback((index) => {
+    setState(prev => {
+      const preguntaActual = prev.preguntasYColores[index];
+      if (!preguntaActual) return prev;
+
+      const preguntasOcupadas = new Set(
+        prev.preguntasYColores
+          .filter((_, preguntaIndex) => preguntaIndex !== index)
+          .map(({ pregunta }) => pregunta)
+      );
+      const preguntasDisponibles = questions.filter(({ question }) => (
+        question !== preguntaActual.pregunta && !preguntasOcupadas.has(question)
+      ));
+
+      if (!preguntasDisponibles.length) return prev;
+
+      const randomIndex = Math.floor(Math.random() * preguntasDisponibles.length);
+      const nuevaPregunta = preguntasDisponibles[randomIndex];
+      const preguntasActualizadas = [...prev.preguntasYColores];
+      preguntasActualizadas[index] = { ...preguntaActual, pregunta: nuevaPregunta.question };
+
+      return { ...prev, preguntasYColores: preguntasActualizadas };
+    });
+  }, []);
+
   const generateRandomLetter = useCallback((useSpecialLetters) => {
     if (isGeneratingLetter) return;
 
@@ -80,12 +107,32 @@ export const TableroBasta = () => {
   }, []);
 
   const questionsList = useMemo(() => (
-    preguntasYColores.map((pregunta, index) => (
-      <p key={`question-${index}`} className="question-label-list" style={{ backgroundColor: pregunta.color }}>
-        {index + 1}. {pregunta.pregunta}
-      </p>
-    ))
-  ), [preguntasYColores]);
+    preguntasYColores.map((pregunta, index) => {
+      const tieneAlternativas = questions.some(({ question }) => (
+        question !== pregunta.pregunta &&
+        !preguntasYColores.some((otraPregunta, otroIndex) => (
+          otroIndex !== index && otraPregunta.pregunta === question
+        ))
+      ));
+
+      return (
+        <div key={`question-${index}`} className="question-item">
+          <p className="question-label-list" style={{ backgroundColor: pregunta.color }}>
+            {index + 1}. {pregunta.pregunta}
+          </p>
+          <button
+            className="question-refresh-button"
+            onClick={() => regenerarPregunta(index)}
+            aria-label={`Generar otra pregunta para la pregunta ${index + 1}`}
+            disabled={!tieneAlternativas}
+            title={tieneAlternativas ? 'Generar otra pregunta' : 'No hay más preguntas disponibles'}
+          >
+            <FontAwesomeIcon icon={faArrowsRotate} aria-hidden="true" />
+          </button>
+        </div>
+      );
+    })
+  ), [preguntasYColores, regenerarPregunta]);
 
   const selectOptions = useMemo(() => (
     Array.from({ length: 11 }, (_, i) => i + 2).map(num => (

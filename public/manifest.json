@@ -6,7 +6,7 @@
     "scope": "/mi_ludoteca/",
     "background_color": "#1A1025",
     "display": "standalone",
-    "orientation": "portrait",
+    "orientation": "any",
     "theme_color": "#5B2D8E",
     "icons": [
         {

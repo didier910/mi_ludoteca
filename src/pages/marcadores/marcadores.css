@@ -387,6 +387,47 @@ button {
   margin-top: 8px;
 }
 
+.tablero-basta .question-item {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.tablero-basta .question-item .question-label-list {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  margin: 0;
+}
+
+.tablero-basta .question-refresh-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 40px;
+  margin: 0;
+  padding: 8px;
+  border: 0;
+  border-radius: 12px;
+  background: #E0D8F0;
+  color: #5B2D8E;
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.tablero-basta .question-refresh-button:hover:not(:disabled) {
+  background: #D1C4E9;
+}
+
+.tablero-basta .question-refresh-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
 @media (max-width: 550px) {
   .tablero-basta .container-info {
     grid-template-columns: 1fr;
